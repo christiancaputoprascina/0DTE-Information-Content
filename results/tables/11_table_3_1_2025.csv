@@ -1,0 +1,13 @@
+row,thesis_label,median,p05,p95,n_sessions
+strikes_in_strip_session_median,"Strikes in the strip, median within the session",64.0,40.5,114.0,247
+strikes_in_strip_session_max,"Strikes in the strip, maximum over the session",97.0,62.0,151.0,247
+strikes_in_strip_1555,Strikes in the strip at 15:55,7.0,4.0,16.0,247
+of_which_puts_1555,of which puts,4.0,2.0,8.0,247
+of_which_calls_1555,of which calls,3.0,1.0,8.0,247
+listed_otm_strikes_1555,Listed OTM strikes at 15:55,222.0,193.0,464.0,247
+reach_below_F_1555_sd,"Reach below the forward at 15:55, standard deviations",2.571670784574953,1.606418129769071,3.9973873825312856,247
+reach_above_F_1555_sd,"Reach above the forward at 15:55, standard deviations",2.1492846462181214,1.21058510573719,3.338165837026775,247
+untruncated_sum_share_session_median,"Share of the untruncated sum kept, median within the session",0.5026520452831266,0.2020502756181876,0.8663174764814452,247
+untruncated_sum_share_1555,Share of the untruncated sum kept at 15:55,0.0488454431622927,0.0178527980022998,0.2289597379586564,247
+last_valid_minute,Last valid minute,948.0,925.0,955.0,247
+strikes_in_strip_session_median_no_empty_minutes,"(not in the thesis) as the first row, leaving out the minutes without a strip",64.0,41.0,114.0,247
